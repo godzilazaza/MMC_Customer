@@ -1,0 +1,6 @@
+{
+  "name": "Aging Report Dashboard",
+  "description": "ระบบรายงานลูกหนี้ค้างชำระและจัดการประวัติการขาย (Aging Report, Customer Balance, Invoice Tracking)",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
